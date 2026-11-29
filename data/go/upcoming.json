@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-28",
+ "fetched": "2026-11-29",
  "source": "Leek Duck (leekduck.com/events), via ScrapedDuck",
  "events": [
   {
@@ -115,26 +115,6 @@
      "key": "pm376.fMEGA",
      "shiny": true,
      "id": "376",
-     "as": [
-      "mega"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "clefable-super-mega-raid-day-2026",
-   "name": "Clefable Super Mega Raid Day",
-   "type": "Raid Day",
-   "kind": "raid-day",
-   "start": "2026-11-28T14:00:00.000",
-   "end": "2026-11-28T17:00:00.000",
-   "link": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/",
-   "mons": [
-    {
-     "name": "Clefable",
-     "key": null,
-     "shiny": null,
-     "id": "36",
      "as": [
       "mega"
      ]
