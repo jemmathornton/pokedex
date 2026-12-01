@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-30",
+ "fetched": "2026-12-01",
  "source": "Leek Duck (leekduck.com/events), via ScrapedDuck",
  "events": [
   {
@@ -10,16 +10,6 @@
    "start": "2026-09-25T10:00:00.000",
    "end": "2027-01-15T20:00:00.000",
    "link": "https://leekduck.com/events/pokemon-x-adidas-2026/",
-   "mons": []
-  },
-  {
-   "id": "go-pass-november-2026",
-   "name": "GO Pass: November",
-   "type": "GO Pass",
-   "kind": "go-pass",
-   "start": "2026-11-03T10:00:00.000",
-   "end": "2026-12-01T10:00:00.000",
-   "link": "https://leekduck.com/events/go-pass-november-2026/",
    "mons": []
   },
   {
@@ -50,16 +40,6 @@
    "start": "2026-11-17T10:00:00.000",
    "end": "2026-12-31T23:59:00.000",
    "link": "https://leekduck.com/events/duolingo-timed-research-2026/",
-   "mons": []
-  },
-  {
-   "id": "twilight-wishes-2026",
-   "name": "Twilight Wishes",
-   "type": "Event",
-   "kind": "event",
-   "start": "2026-11-24T10:00:00.000",
-   "end": "2026-11-30T20:00:00.000",
-   "link": "https://leekduck.com/events/twilight-wishes-2026/",
    "mons": []
   },
   {
@@ -117,26 +97,6 @@
      "id": "376",
      "as": [
       "mega"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "max-mondays-2026-11-30",
-   "name": "Dynamax Cryogonal Max Monday",
-   "type": "Max Mondays",
-   "kind": "max-mondays",
-   "start": "2026-11-30T06:00:00.000",
-   "end": "2026-11-30T21:00:00.000",
-   "link": "https://leekduck.com/events/max-mondays-2026-11-30/",
-   "mons": [
-    {
-     "name": "Cryogonal",
-     "key": null,
-     "shiny": null,
-     "id": "615",
-     "as": [
-      "dynamax"
      ]
     }
    ]
@@ -645,13 +605,13 @@
    ]
   },
   {
-   "id": "raid-day-december-2026",
-   "name": "Raid Day",
+   "id": "clone-special-raid-day-2026",
+   "name": "Clone Special Raid Day",
    "type": "Raid Day",
    "kind": "raid-day",
-   "start": "2026-12-19T14:00:00.000",
-   "end": "2026-12-19T17:00:00.000",
-   "link": "https://leekduck.com/events/raid-day-december-2026/",
+   "start": "2026-12-19T00:00:00.000",
+   "end": "2026-12-19T23:59:00.000",
+   "link": "https://leekduck.com/events/clone-special-raid-day-2026/",
    "mons": []
   },
   {
@@ -925,6 +885,16 @@
    "start": "2027-01-09T14:00:00.000",
    "end": "2027-01-09T17:00:00.000",
    "link": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
+   "mons": []
+  },
+  {
+   "id": "choose-your-path-daydream-destinations-2027-01-12",
+   "name": "Choose Your Path: Daydream Destinations (January 12, 2027)",
+   "type": "Choose Your Path",
+   "kind": "choose-your-path",
+   "start": "2027-01-12T10:00:00.000",
+   "end": "2027-01-18T20:00:00.000",
+   "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
    "mons": []
   }
  ]
