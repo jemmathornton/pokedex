@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-01",
+ "fetched": "2026-12-02",
  "source": "Leek Duck (leekduck.com/events), via ScrapedDuck",
  "events": [
   {
@@ -13,26 +13,6 @@
    "mons": []
   },
   {
-   "id": "shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026",
-   "name": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
-   "type": "Raid Battles",
-   "kind": "raid-battles",
-   "start": "2026-11-16T06:00:00.000",
-   "end": "2026-12-01T22:00:00.000",
-   "link": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/",
-   "mons": [
-    {
-     "name": "Tornadus (Incarnate)",
-     "key": "641_11",
-     "shiny": false,
-     "id": "641-incarnate",
-     "as": [
-      "shadow"
-     ]
-    }
-   ]
-  },
-  {
    "id": "duolingo-timed-research-2026",
    "name": "Pokémon GO and Duolingo Timed Research",
    "type": "Timed Research",
@@ -41,65 +21,6 @@
    "end": "2026-12-31T23:59:00.000",
    "link": "https://leekduck.com/events/duolingo-timed-research-2026/",
    "mons": []
-  },
-  {
-   "id": "deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026",
-   "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
-   "type": "Raid Battles",
-   "kind": "raid-battles",
-   "start": "2026-11-25T06:00:00.000",
-   "end": "2026-12-01T22:00:00.000",
-   "link": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/",
-   "mons": [
-    {
-     "name": "Deoxys (Normal)",
-     "key": "386_11",
-     "shiny": true,
-     "id": "386",
-     "as": []
-    },
-    {
-     "name": "Deoxys (Defense)",
-     "key": "386_13",
-     "shiny": true,
-     "id": "386-defense",
-     "as": []
-    },
-    {
-     "name": "Deoxys (Attack)",
-     "key": "386_12",
-     "shiny": true,
-     "id": "386-attack",
-     "as": []
-    },
-    {
-     "name": "Deoxys (Speed)",
-     "key": "386_14",
-     "shiny": true,
-     "id": "386-speed",
-     "as": []
-    }
-   ]
-  },
-  {
-   "id": "mega-metagross-in-mega-raids-november-2026",
-   "name": "Mega Metagross in Mega Raids",
-   "type": "Raid Battles",
-   "kind": "raid-battles",
-   "start": "2026-11-25T06:00:00.000",
-   "end": "2026-12-01T22:00:00.000",
-   "link": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
-   "mons": [
-    {
-     "name": "Mega Metagross",
-     "key": "pm376.fMEGA",
-     "shiny": true,
-     "id": "376",
-     "as": [
-      "mega"
-     ]
-    }
-   ]
   },
   {
    "id": "tropical-paradise-2026",
