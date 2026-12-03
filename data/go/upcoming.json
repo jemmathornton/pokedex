@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-02",
+ "fetched": "2026-12-03",
  "source": "Leek Duck (leekduck.com/events), via ScrapedDuck",
  "events": [
   {
@@ -97,24 +97,6 @@
      "as": [
       "shadow"
      ]
-    }
-   ]
-  },
-  {
-   "id": "raidhour20261202",
-   "name": "Regidrago Raid Hour",
-   "type": "Raid Hour",
-   "kind": "raid-hour",
-   "start": "2026-12-02T18:00:00.000",
-   "end": "2026-12-02T19:00:00.000",
-   "link": "https://leekduck.com/events/raidhour20261202/",
-   "mons": [
-    {
-     "name": "Regidrago",
-     "key": null,
-     "shiny": null,
-     "id": "895",
-     "as": []
     }
    ]
   },
