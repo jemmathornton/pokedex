@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-03",
+ "fetched": "2026-12-04",
  "source": "Leek Duck (leekduck.com/events), via ScrapedDuck",
  "events": [
   {
@@ -97,24 +97,6 @@
      "as": [
       "shadow"
      ]
-    }
-   ]
-  },
-  {
-   "id": "pokemonspotlighthour2026-12-03",
-   "name": "Wimpod Spotlight Hour",
-   "type": "Pokémon Spotlight Hour",
-   "kind": "pokemon-spotlight-hour",
-   "start": "2026-12-03T18:00:00.000",
-   "end": "2026-12-03T19:00:00.000",
-   "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
-   "mons": [
-    {
-     "name": "Wimpod",
-     "key": "pm767",
-     "shiny": true,
-     "id": "767",
-     "as": []
     }
    ]
   },
@@ -622,14 +604,22 @@
    ]
   },
   {
-   "id": "hatch-day-december-2026",
-   "name": "Hatch Day",
+   "id": "chingling-hatch-day-2026",
+   "name": "Chingling Hatch Day",
    "type": "Event",
    "kind": "event",
    "start": "2026-12-26T11:00:00.000",
    "end": "2026-12-26T17:00:00.000",
-   "link": "https://leekduck.com/events/hatch-day-december-2026/",
-   "mons": []
+   "link": "https://leekduck.com/events/chingling-hatch-day-2026/",
+   "mons": [
+    {
+     "name": "Chingling",
+     "key": null,
+     "shiny": null,
+     "id": "433",
+     "as": []
+    }
+   ]
   },
   {
    "id": "max-mondays-2026-12-28",
