@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-04",
+ "fetched": "2026-12-18",
  "source": "Leek Duck (leekduck.com/events), via ScrapedDuck",
  "events": [
   {
@@ -17,19 +17,9 @@
    "name": "Pokémon GO and Duolingo Timed Research",
    "type": "Timed Research",
    "kind": "timed-research",
-   "start": "2026-11-17T10:00:00.000",
+   "start": "2026-11-17T01:00:00.000Z",
    "end": "2026-12-31T23:59:00.000",
    "link": "https://leekduck.com/events/duolingo-timed-research-2026/",
-   "mons": []
-  },
-  {
-   "id": "tropical-paradise-2026",
-   "name": "Tropical Paradise",
-   "type": "Event",
-   "kind": "event",
-   "start": "2026-12-01T10:00:00.000",
-   "end": "2026-12-07T20:00:00.000",
-   "link": "https://leekduck.com/events/tropical-paradise-2026/",
    "mons": []
   },
   {
@@ -41,44 +31,6 @@
    "end": "2027-01-05T10:00:00.000",
    "link": "https://leekduck.com/events/go-pass-december-2026/",
    "mons": []
-  },
-  {
-   "id": "mega-slowbro-in-mega-raids-december-2026",
-   "name": "Mega Slowbro in Mega Raids",
-   "type": "Raid Battles",
-   "kind": "raid-battles",
-   "start": "2026-12-02T06:00:00.000",
-   "end": "2026-12-08T22:00:00.000",
-   "link": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
-   "mons": [
-    {
-     "name": "Mega Slowbro",
-     "key": "080_51",
-     "shiny": true,
-     "id": "80",
-     "as": [
-      "mega"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "regidrago-in-5-star-raid-battles-december-2026",
-   "name": "Regidrago in 5-star Raid Battles",
-   "type": "Raid Battles",
-   "kind": "raid-battles",
-   "start": "2026-12-02T06:00:00.000",
-   "end": "2026-12-08T22:00:00.000",
-   "link": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
-   "mons": [
-    {
-     "name": "Regidrago",
-     "key": "pm895",
-     "shiny": true,
-     "id": "895",
-     "as": []
-    }
-   ]
   },
   {
    "id": "shadow-dialga-in-shadow-raids-december-2026",
@@ -101,311 +53,6 @@
    ]
   },
   {
-   "id": "gigantamax-inteleon-max-battle-day-2026",
-   "name": "Gigantamax Inteleon Max Battle Day",
-   "type": "Max Battles",
-   "kind": "max-battles",
-   "start": "2026-12-05T14:00:00.000",
-   "end": "2026-12-05T17:00:00.000",
-   "link": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
-   "mons": [
-    {
-     "name": "Inteleon",
-     "key": null,
-     "shiny": null,
-     "id": "818",
-     "as": [
-      "gmax"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "max-mondays-2026-12-07",
-   "name": "Dynamax Deino Max Monday",
-   "type": "Max Mondays",
-   "kind": "max-mondays",
-   "start": "2026-12-07T06:00:00.000",
-   "end": "2026-12-07T21:00:00.000",
-   "link": "https://leekduck.com/events/max-mondays-2026-12-07/",
-   "mons": [
-    {
-     "name": "Deino",
-     "key": null,
-     "shiny": null,
-     "id": "633",
-     "as": [
-      "dynamax"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "pokemon-champions-celebration-event-2026",
-   "name": "Pokémon Champions Celebration Event 2026",
-   "type": "Event",
-   "kind": "event",
-   "start": "2026-12-08T10:00:00.000",
-   "end": "2026-12-14T20:00:00.000",
-   "link": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-   "mons": []
-  },
-  {
-   "id": "mega-gengar-in-mega-raids-december-2026",
-   "name": "Mega Gengar in Mega Raids",
-   "type": "Raid Battles",
-   "kind": "raid-battles",
-   "start": "2026-12-09T06:00:00.000",
-   "end": "2026-12-15T22:00:00.000",
-   "link": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
-   "mons": [
-    {
-     "name": "Mega Gengar",
-     "key": "094_51",
-     "shiny": true,
-     "id": "94",
-     "as": [
-      "mega"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "pokemon-champions-celebration-5-star-raid-battles-december-2026",
-   "name": "Pokémon Champions Celebration 5-star Raid Battles",
-   "type": "Raid Battles",
-   "kind": "raid-battles",
-   "start": "2026-12-09T06:00:00.000",
-   "end": "2026-12-15T22:00:00.000",
-   "link": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
-   "mons": [
-    {
-     "name": "Latias",
-     "key": "380_00",
-     "shiny": true,
-     "id": "380",
-     "as": []
-    },
-    {
-     "name": "Latios",
-     "key": "381_00",
-     "shiny": true,
-     "id": "381",
-     "as": []
-    },
-    {
-     "name": "Heatran",
-     "key": "485_00",
-     "shiny": true,
-     "id": "485",
-     "as": []
-    },
-    {
-     "name": "Cobalion",
-     "key": "638_00",
-     "shiny": true,
-     "id": "638",
-     "as": []
-    },
-    {
-     "name": "Terrakion",
-     "key": "639_00",
-     "shiny": true,
-     "id": "639",
-     "as": []
-    },
-    {
-     "name": "Virizion",
-     "key": "640_00",
-     "shiny": true,
-     "id": "640",
-     "as": []
-    },
-    {
-     "name": "Regieleki",
-     "key": "pm894",
-     "shiny": true,
-     "id": "894",
-     "as": []
-    },
-    {
-     "name": "Regidrago",
-     "key": "pm895",
-     "shiny": true,
-     "id": "895",
-     "as": []
-    }
-   ]
-  },
-  {
-   "id": "raidhour20261209",
-   "name": "Unannounced Raid Hour",
-   "type": "Raid Hour",
-   "kind": "raid-hour",
-   "start": "2026-12-09T18:00:00.000",
-   "end": "2026-12-09T19:00:00.000",
-   "link": "https://leekduck.com/events/raidhour20261209/",
-   "mons": []
-  },
-  {
-   "id": "pokemonspotlighthour2026-12-10",
-   "name": "Starly Spotlight Hour",
-   "type": "Pokémon Spotlight Hour",
-   "kind": "pokemon-spotlight-hour",
-   "start": "2026-12-10T18:00:00.000",
-   "end": "2026-12-10T19:00:00.000",
-   "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/",
-   "mons": [
-    {
-     "name": "Starly",
-     "key": "396_00",
-     "shiny": true,
-     "id": "396",
-     "as": []
-    }
-   ]
-  },
-  {
-   "id": "minior-showers-geminids-2026",
-   "name": "Minior Showers: Geminids 2026",
-   "type": "Event",
-   "kind": "event",
-   "start": "2026-12-11T17:00:00.000",
-   "end": "2026-12-16T23:59:00.000",
-   "link": "https://leekduck.com/events/minior-showers-geminids-2026/",
-   "mons": [
-    {
-     "name": "Minior",
-     "key": null,
-     "shiny": null,
-     "id": "774-green",
-     "as": []
-    }
-   ]
-  },
-  {
-   "id": "december-communityday2026",
-   "name": "December Community Day 2026",
-   "type": "Community Day",
-   "kind": "community-day",
-   "start": "2026-12-12T14:00:00.000",
-   "end": "2026-12-13T17:00:00.000",
-   "link": "https://leekduck.com/events/december-communityday2026/",
-   "mons": [
-    {
-     "name": "Vulpix",
-     "key": "037_00",
-     "shiny": true,
-     "id": "37",
-     "as": []
-    },
-    {
-     "name": "Grookey",
-     "key": "pm810",
-     "shiny": true,
-     "id": "810",
-     "as": []
-    },
-    {
-     "name": "Scorbunny",
-     "key": "pm813",
-     "shiny": true,
-     "id": "813",
-     "as": []
-    },
-    {
-     "name": "Lechonk",
-     "key": "pm915",
-     "shiny": true,
-     "id": "915",
-     "as": []
-    },
-    {
-     "name": "Tinkatink",
-     "key": "pm957",
-     "shiny": true,
-     "id": "957",
-     "as": []
-    },
-    {
-     "name": "Piplup",
-     "key": "393_00",
-     "shiny": true,
-     "id": "393",
-     "as": []
-    },
-    {
-     "name": "Zorua",
-     "key": "pm570",
-     "shiny": true,
-     "id": "570",
-     "as": []
-    },
-    {
-     "name": "Pawniard",
-     "key": "624_00",
-     "shiny": true,
-     "id": "624",
-     "as": []
-    },
-    {
-     "name": "Sobble",
-     "key": "pm816",
-     "shiny": true,
-     "id": "816",
-     "as": []
-    },
-    {
-     "name": "Nickit",
-     "key": "pm827",
-     "shiny": true,
-     "id": "827",
-     "as": []
-    },
-    {
-     "name": "Frigibax",
-     "key": "pm996",
-     "shiny": true,
-     "id": "996",
-     "as": []
-    },
-    {
-     "name": "Gible",
-     "key": "443_00",
-     "shiny": true,
-     "id": "443",
-     "as": []
-    },
-    {
-     "name": "Deino",
-     "key": "633_00",
-     "shiny": true,
-     "id": "633",
-     "as": []
-    }
-   ]
-  },
-  {
-   "id": "max-mondays-2026-12-14",
-   "name": "Dynamax Eevee Max Monday",
-   "type": "Max Mondays",
-   "kind": "max-mondays",
-   "start": "2026-12-14T06:00:00.000",
-   "end": "2026-12-14T21:00:00.000",
-   "link": "https://leekduck.com/events/max-mondays-2026-12-14/",
-   "mons": [
-    {
-     "name": "Eevee",
-     "key": null,
-     "shiny": null,
-     "id": "133",
-     "as": [
-      "dynamax"
-     ]
-    }
-   ]
-  },
-  {
    "id": "choose-your-path-daydream-destinations-2026-12-15",
    "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
    "type": "Choose Your Path",
@@ -413,6 +60,16 @@
    "start": "2026-12-15T10:00:00.000",
    "end": "2026-12-21T20:00:00.000",
    "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
+   "mons": []
+  },
+  {
+   "id": "earn-xp-every-day",
+   "name": "Earn XP Every Day",
+   "type": "Timed Research",
+   "kind": "timed-research",
+   "start": "2026-12-15T10:00:00.000",
+   "end": "2027-01-03T10:00:00.000",
+   "link": "https://leekduck.com/events/earn-xp-every-day/",
    "mons": []
   },
   {
@@ -450,42 +107,6 @@
      "as": [
       "mega"
      ]
-    }
-   ]
-  },
-  {
-   "id": "raidhour20261216",
-   "name": "Ho-Oh Raid Hour",
-   "type": "Raid Hour",
-   "kind": "raid-hour",
-   "start": "2026-12-16T18:00:00.000",
-   "end": "2026-12-16T19:00:00.000",
-   "link": "https://leekduck.com/events/raidhour20261216/",
-   "mons": [
-    {
-     "name": "Ho-Oh",
-     "key": null,
-     "shiny": null,
-     "id": "250",
-     "as": []
-    }
-   ]
-  },
-  {
-   "id": "pokemonspotlighthour2026-12-17",
-   "name": "Bergmite Spotlight Hour",
-   "type": "Pokémon Spotlight Hour",
-   "kind": "pokemon-spotlight-hour",
-   "start": "2026-12-17T18:00:00.000",
-   "end": "2026-12-17T19:00:00.000",
-   "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
-   "mons": [
-    {
-     "name": "Bergmite",
-     "key": "pm712",
-     "shiny": true,
-     "id": "712",
-     "as": []
     }
    ]
   },
@@ -602,6 +223,16 @@
      "as": []
     }
    ]
+  },
+  {
+   "id": "holiday-gift-timed-research",
+   "name": "Holiday Gift Timed Research",
+   "type": "Timed Research",
+   "kind": "timed-research",
+   "start": "2026-12-25T00:00:00.000",
+   "end": "2026-12-28T20:00:00.000",
+   "link": "https://leekduck.com/events/holiday-gift-timed-research/",
+   "mons": []
   },
   {
    "id": "chingling-hatch-day-2026",
@@ -762,23 +393,167 @@
   },
   {
    "id": "january-communitydayclassic2027",
-   "name": "January Community Day Classic",
+   "name": "Treecko Community Day Classic",
    "type": "Community Day",
    "kind": "community-day",
    "start": "2027-01-02T14:00:00.000",
    "end": "2027-01-02T17:00:00.000",
    "link": "https://leekduck.com/events/january-communitydayclassic2027/",
+   "mons": [
+    {
+     "name": "Treecko",
+     "key": "252_00",
+     "shiny": true,
+     "id": "252",
+     "as": []
+    }
+   ]
+  },
+  {
+   "id": "max-mondays-2027-01-04",
+   "name": "Dynamax Roggenrola Max Monday",
+   "type": "Max Mondays",
+   "kind": "max-mondays",
+   "start": "2027-01-04T06:00:00.000",
+   "end": "2027-01-04T21:00:00.000",
+   "link": "https://leekduck.com/events/max-mondays-2027-01-04/",
+   "mons": [
+    {
+     "name": "Roggenrola",
+     "key": null,
+     "shiny": null,
+     "id": "524",
+     "as": [
+      "dynamax"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "winter-marathon-warming-up-2027",
+   "name": "Winter Marathon: Warming Up",
+   "type": "Event",
+   "kind": "event",
+   "start": "2027-01-05T10:00:00.000",
+   "end": "2027-01-11T20:00:00.000",
+   "link": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
    "mons": []
   },
   {
-   "id": "super-mega-raid-day-january-2027",
-   "name": "Super Mega Raid Day",
+   "id": "mega-latios-in-mega-raids-january-2027",
+   "name": "Mega Latios in Mega Raids",
+   "type": "Raid Battles",
+   "kind": "raid-battles",
+   "start": "2027-01-06T06:00:00.000",
+   "end": "2027-01-12T22:00:00.000",
+   "link": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/",
+   "mons": [
+    {
+     "name": "Mega Latios",
+     "key": "pm381.fMEGA",
+     "shiny": true,
+     "id": "381",
+     "as": [
+      "mega"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shadow-palkia-in-shadow-raids-january-2027",
+   "name": "Shadow Palkia in Shadow Raids",
+   "type": "Raid Battles",
+   "kind": "raid-battles",
+   "start": "2027-01-06T06:00:00.000",
+   "end": "2027-02-02T22:00:00.000",
+   "link": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/",
+   "mons": [
+    {
+     "name": "Palkia",
+     "key": "484_00",
+     "shiny": false,
+     "id": "484",
+     "as": [
+      "shadow"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "raidhour20270106",
+   "name": "Mega Latios Raid Hour",
+   "type": "Raid Hour",
+   "kind": "raid-hour",
+   "start": "2027-01-06T18:00:00.000",
+   "end": "2027-01-06T19:00:00.000",
+   "link": "https://leekduck.com/events/raidhour20270106/",
+   "mons": [
+    {
+     "name": "Latios",
+     "key": null,
+     "shiny": null,
+     "id": "381",
+     "as": []
+    }
+   ]
+  },
+  {
+   "id": "pokemonspotlighthour2027-01-07",
+   "name": "Machop Spotlight Hour",
+   "type": "Pokémon Spotlight Hour",
+   "kind": "pokemon-spotlight-hour",
+   "start": "2027-01-07T18:00:00.000",
+   "end": "2027-01-07T19:00:00.000",
+   "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/",
+   "mons": [
+    {
+     "name": "Machop",
+     "key": "066_00",
+     "shiny": true,
+     "id": "66",
+     "as": []
+    }
+   ]
+  },
+  {
+   "id": "froslass-super-mega-raid-day-2027",
+   "name": "Froslass Super Mega Raid Day",
    "type": "Raid Day",
    "kind": "raid-day",
    "start": "2027-01-09T14:00:00.000",
    "end": "2027-01-09T17:00:00.000",
-   "link": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
-   "mons": []
+   "link": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
+   "mons": [
+    {
+     "name": "Froslass",
+     "key": null,
+     "shiny": null,
+     "id": "478",
+     "as": [
+      "mega"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "max-mondays-2027-01-11",
+   "name": "Dynamax Slowpoke Max Monday",
+   "type": "Max Mondays",
+   "kind": "max-mondays",
+   "start": "2027-01-11T06:00:00.000",
+   "end": "2027-01-11T21:00:00.000",
+   "link": "https://leekduck.com/events/max-mondays-2027-01-11/",
+   "mons": [
+    {
+     "name": "Slowpoke",
+     "key": null,
+     "shiny": null,
+     "id": "79",
+     "as": [
+      "dynamax"
+     ]
+    }
+   ]
   },
   {
    "id": "choose-your-path-daydream-destinations-2027-01-12",
@@ -789,6 +564,360 @@
    "end": "2027-01-18T20:00:00.000",
    "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
    "mons": []
+  },
+  {
+   "id": "mega-latias-in-mega-raids-january-2027",
+   "name": "Mega Latias in Mega Raids",
+   "type": "Raid Battles",
+   "kind": "raid-battles",
+   "start": "2027-01-13T06:00:00.000",
+   "end": "2027-01-19T22:00:00.000",
+   "link": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/",
+   "mons": [
+    {
+     "name": "Mega Latias",
+     "key": "pm380.fMEGA",
+     "shiny": true,
+     "id": "380",
+     "as": [
+      "mega"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "raidhour20270113",
+   "name": "Mega Latias Raid Hour",
+   "type": "Raid Hour",
+   "kind": "raid-hour",
+   "start": "2027-01-13T18:00:00.000",
+   "end": "2027-01-13T19:00:00.000",
+   "link": "https://leekduck.com/events/raidhour20270113/",
+   "mons": [
+    {
+     "name": "Latias",
+     "key": null,
+     "shiny": null,
+     "id": "380",
+     "as": []
+    }
+   ]
+  },
+  {
+   "id": "pokemonspotlighthour2027-01-14",
+   "name": "Shroomish Spotlight Hour",
+   "type": "Pokémon Spotlight Hour",
+   "kind": "pokemon-spotlight-hour",
+   "start": "2027-01-14T18:00:00.000",
+   "end": "2027-01-14T19:00:00.000",
+   "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/",
+   "mons": [
+    {
+     "name": "Shroomish",
+     "key": "285_00",
+     "shiny": true,
+     "id": "285",
+     "as": []
+    }
+   ]
+  },
+  {
+   "id": "january-communityday2027",
+   "name": "Charcadet Community Day",
+   "type": "Community Day",
+   "kind": "community-day",
+   "start": "2027-01-16T14:00:00.000",
+   "end": "2027-01-16T17:00:00.000",
+   "link": "https://leekduck.com/events/january-communityday2027/",
+   "mons": [
+    {
+     "name": "Charcadet",
+     "key": "pm935",
+     "shiny": true,
+     "id": "935",
+     "as": []
+    }
+   ]
+  },
+  {
+   "id": "gigantamax-inteleon-max-battle-day-makeup",
+   "name": "[Makeup] Gigantamax Inteleon Max Battle Day",
+   "type": "Max Battles",
+   "kind": "max-battles",
+   "start": "2027-01-17T14:00:00.000",
+   "end": "2027-01-17T17:00:00.000",
+   "link": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/",
+   "mons": [
+    {
+     "name": "Inteleon",
+     "key": null,
+     "shiny": null,
+     "id": "818",
+     "as": [
+      "gmax"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "max-mondays-2027-01-18",
+   "name": "Dynamax Mareanie Max Monday",
+   "type": "Max Mondays",
+   "kind": "max-mondays",
+   "start": "2027-01-18T06:00:00.000",
+   "end": "2027-01-18T21:00:00.000",
+   "link": "https://leekduck.com/events/max-mondays-2027-01-18/",
+   "mons": [
+    {
+     "name": "Mareanie",
+     "key": null,
+     "shiny": null,
+     "id": "747",
+     "as": [
+      "dynamax"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gone-fishing-2027",
+   "name": "Gone Fishing",
+   "type": "Event",
+   "kind": "event",
+   "start": "2027-01-19T10:00:00.000",
+   "end": "2027-01-25T20:00:00.000",
+   "link": "https://leekduck.com/events/gone-fishing-2027/",
+   "mons": []
+  },
+  {
+   "id": "mega-mawile-in-mega-raids-january-2027",
+   "name": "Mega Mawile in Mega Raids",
+   "type": "Raid Battles",
+   "kind": "raid-battles",
+   "start": "2027-01-20T06:00:00.000",
+   "end": "2027-01-26T22:00:00.000",
+   "link": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/",
+   "mons": [
+    {
+     "name": "Mega Mawile",
+     "key": "303_51",
+     "shiny": true,
+     "id": "303",
+     "as": [
+      "mega"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "raikou-entei-suicune-in-5-star-raid-battles-january-2027",
+   "name": "Raikou, Entei, and Suicune in 5-star Raid Battles",
+   "type": "Raid Battles",
+   "kind": "raid-battles",
+   "start": "2027-01-20T06:00:00.000",
+   "end": "2027-01-26T22:00:00.000",
+   "link": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/",
+   "mons": [
+    {
+     "name": "Raikou",
+     "key": "243_00",
+     "shiny": true,
+     "id": "243",
+     "as": []
+    },
+    {
+     "name": "Entei",
+     "key": "244_00",
+     "shiny": true,
+     "id": "244",
+     "as": []
+    },
+    {
+     "name": "Suicune",
+     "key": "245_00",
+     "shiny": true,
+     "id": "245",
+     "as": []
+    }
+   ]
+  },
+  {
+   "id": "raidhour20270120",
+   "name": "Raikou, Entei, and Suicune Raid Hour",
+   "type": "Raid Hour",
+   "kind": "raid-hour",
+   "start": "2027-01-20T18:00:00.000",
+   "end": "2027-01-20T19:00:00.000",
+   "link": "https://leekduck.com/events/raidhour20270120/",
+   "mons": [
+    {
+     "name": "Suicune",
+     "key": null,
+     "shiny": null,
+     "id": "245",
+     "as": []
+    },
+    {
+     "name": "Raikou",
+     "key": null,
+     "shiny": null,
+     "id": "243",
+     "as": []
+    },
+    {
+     "name": "Entei",
+     "key": null,
+     "shiny": null,
+     "id": "244",
+     "as": []
+    }
+   ]
+  },
+  {
+   "id": "pokemonspotlighthour2027-01-21",
+   "name": "Goldeen, Remoraid, and Finneon Spotlight Hour",
+   "type": "Pokémon Spotlight Hour",
+   "kind": "pokemon-spotlight-hour",
+   "start": "2027-01-21T18:00:00.000",
+   "end": "2027-01-21T19:00:00.000",
+   "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/",
+   "mons": [
+    {
+     "name": "Goldeen",
+     "key": "118_00",
+     "shiny": true,
+     "id": "118",
+     "as": []
+    },
+    {
+     "name": "Remoraid",
+     "key": "223_00",
+     "shiny": true,
+     "id": "223",
+     "as": []
+    },
+    {
+     "name": "Finneon",
+     "key": "456_00",
+     "shiny": true,
+     "id": "456",
+     "as": []
+    }
+   ]
+  },
+  {
+   "id": "max-battle-day-january-2027",
+   "name": "Max Battle Day",
+   "type": "Max Battles",
+   "kind": "max-battles",
+   "start": "2027-01-23T14:00:00.000",
+   "end": "2027-01-23T17:00:00.000",
+   "link": "https://leekduck.com/events/max-battle-day-january-2027/",
+   "mons": []
+  },
+  {
+   "id": "max-mondays-2027-01-25",
+   "name": "Dynamax Trapinch Max Monday",
+   "type": "Max Mondays",
+   "kind": "max-mondays",
+   "start": "2027-01-25T06:00:00.000",
+   "end": "2027-01-25T21:00:00.000",
+   "link": "https://leekduck.com/events/max-mondays-2027-01-25/",
+   "mons": [
+    {
+     "name": "Trapinch",
+     "key": null,
+     "shiny": null,
+     "id": "328",
+     "as": [
+      "dynamax"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "choose-your-path-daydream-destinations-2027-01-26",
+   "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
+   "type": "Choose Your Path",
+   "kind": "choose-your-path",
+   "start": "2027-01-26T10:00:00.000",
+   "end": "2027-02-01T20:00:00.000",
+   "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
+   "mons": []
+  },
+  {
+   "id": "mega-steelix-in-mega-raids-january-2027",
+   "name": "Mega Steelix in Mega Raids",
+   "type": "Raid Battles",
+   "kind": "raid-battles",
+   "start": "2027-01-27T06:00:00.000",
+   "end": "2027-02-02T22:00:00.000",
+   "link": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/",
+   "mons": [
+    {
+     "name": "Mega Steelix",
+     "key": "pm208.fMEGA",
+     "shiny": true,
+     "id": "208",
+     "as": [
+      "mega"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reshiram-in-5-star-raid-battles-january-2027",
+   "name": "Reshiram in 5-star Raid Battles",
+   "type": "Raid Battles",
+   "kind": "raid-battles",
+   "start": "2027-01-27T06:00:00.000",
+   "end": "2027-02-02T22:00:00.000",
+   "link": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/",
+   "mons": [
+    {
+     "name": "Reshiram",
+     "key": "643_00",
+     "shiny": true,
+     "id": "643",
+     "as": []
+    }
+   ]
+  },
+  {
+   "id": "raidhour20270127",
+   "name": "Reshiram Raid Hour",
+   "type": "Raid Hour",
+   "kind": "raid-hour",
+   "start": "2027-01-27T18:00:00.000",
+   "end": "2027-01-27T19:00:00.000",
+   "link": "https://leekduck.com/events/raidhour20270127/",
+   "mons": [
+    {
+     "name": "Reshiram",
+     "key": null,
+     "shiny": null,
+     "id": "643",
+     "as": []
+    }
+   ]
+  },
+  {
+   "id": "pokemonspotlighthour2027-01-28",
+   "name": "Stunky Spotlight Hour",
+   "type": "Pokémon Spotlight Hour",
+   "kind": "pokemon-spotlight-hour",
+   "start": "2027-01-28T18:00:00.000",
+   "end": "2027-01-28T19:00:00.000",
+   "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/",
+   "mons": [
+    {
+     "name": "Stunky",
+     "key": "434_00",
+     "shiny": true,
+     "id": "434",
+     "as": []
+    }
+   ]
   }
  ]
 }
