@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18",
+ "fetched": "2026-12-22",
  "source": "Leek Duck (leekduck.com/events), via ScrapedDuck",
  "events": [
   {
@@ -53,16 +53,6 @@
    ]
   },
   {
-   "id": "choose-your-path-daydream-destinations-2026-12-15",
-   "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
-   "type": "Choose Your Path",
-   "kind": "choose-your-path",
-   "start": "2026-12-15T10:00:00.000",
-   "end": "2026-12-21T20:00:00.000",
-   "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-   "mons": []
-  },
-  {
    "id": "earn-xp-every-day",
    "name": "Earn XP Every Day",
    "type": "Timed Research",
@@ -106,36 +96,6 @@
      "id": "227",
      "as": [
       "mega"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "clone-special-raid-day-2026",
-   "name": "Clone Special Raid Day",
-   "type": "Raid Day",
-   "kind": "raid-day",
-   "start": "2026-12-19T00:00:00.000",
-   "end": "2026-12-19T23:59:00.000",
-   "link": "https://leekduck.com/events/clone-special-raid-day-2026/",
-   "mons": []
-  },
-  {
-   "id": "max-mondays-2026-12-21",
-   "name": "Dynamax Alolan Sandshrew Max Monday",
-   "type": "Max Mondays",
-   "kind": "max-mondays",
-   "start": "2026-12-21T06:00:00.000",
-   "end": "2026-12-21T21:00:00.000",
-   "link": "https://leekduck.com/events/max-mondays-2026-12-21/",
-   "mons": [
-    {
-     "name": "Sandshrew (Alolan)",
-     "key": null,
-     "shiny": null,
-     "id": "27-alolan",
-     "as": [
-      "dynamax"
      ]
     }
    ]
@@ -437,6 +397,16 @@
    "start": "2027-01-05T10:00:00.000",
    "end": "2027-01-11T20:00:00.000",
    "link": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
+   "mons": []
+  },
+  {
+   "id": "go-pass-january-2027",
+   "name": "GO Pass: January",
+   "type": "GO Pass",
+   "kind": "go-pass",
+   "start": "2027-01-05T10:00:00.000",
+   "end": "2027-02-02T10:00:00.000",
+   "link": "https://leekduck.com/events/go-pass-january-2027/",
    "mons": []
   },
   {
@@ -806,14 +776,24 @@
    ]
   },
   {
-   "id": "max-battle-day-january-2027",
-   "name": "Max Battle Day",
+   "id": "gigantamax-toxtricity-max-battle-day-2027",
+   "name": "Gigantamax Toxtricity Max Battle Day",
    "type": "Max Battles",
    "kind": "max-battles",
    "start": "2027-01-23T14:00:00.000",
    "end": "2027-01-23T17:00:00.000",
-   "link": "https://leekduck.com/events/max-battle-day-january-2027/",
-   "mons": []
+   "link": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/",
+   "mons": [
+    {
+     "name": "Toxtricity",
+     "key": null,
+     "shiny": null,
+     "id": "849-low-key",
+     "as": [
+      "gmax"
+     ]
+    }
+   ]
   },
   {
    "id": "max-mondays-2027-01-25",
@@ -918,6 +898,16 @@
      "as": []
     }
    ]
+  },
+  {
+   "id": "super-mega-raid-day-january-30-2027",
+   "name": "Super Mega Raid Day",
+   "type": "Raid Day",
+   "kind": "raid-day",
+   "start": "2027-01-30T14:00:00.000",
+   "end": "2027-01-30T17:00:00.000",
+   "link": "https://leekduck.com/events/super-mega-raid-day-january-30-2027/",
+   "mons": []
   }
  ]
 }
