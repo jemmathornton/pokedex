@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22",
+ "fetched": "2026-12-23",
  "source": "Leek Duck (leekduck.com/events), via ScrapedDuck",
  "events": [
   {
@@ -61,44 +61,6 @@
    "end": "2027-01-03T10:00:00.000",
    "link": "https://leekduck.com/events/earn-xp-every-day/",
    "mons": []
-  },
-  {
-   "id": "ho-oh-in-5-star-raid-battles-december-2026",
-   "name": "Ho-Oh in 5-star Raid Battles",
-   "type": "Raid Battles",
-   "kind": "raid-battles",
-   "start": "2026-12-16T06:00:00.000",
-   "end": "2026-12-22T22:00:00.000",
-   "link": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
-   "mons": [
-    {
-     "name": "Ho-Oh",
-     "key": "250_00",
-     "shiny": true,
-     "id": "250",
-     "as": []
-    }
-   ]
-  },
-  {
-   "id": "mega-skarmory-in-mega-raids-december-2026",
-   "name": "Mega Skarmory in Mega Raids",
-   "type": "Raid Battles",
-   "kind": "raid-battles",
-   "start": "2026-12-16T06:00:00.000",
-   "end": "2026-12-22T22:00:00.000",
-   "link": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-   "mons": [
-    {
-     "name": "Mega Skarmory",
-     "key": null,
-     "shiny": true,
-     "id": "227",
-     "as": [
-      "mega"
-     ]
-    }
-   ]
   },
   {
    "id": "winter-holiday-2026",
