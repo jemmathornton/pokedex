@@ -81,3 +81,11 @@
   check: Dynamax Slowpoke Max Monday: Slowpoke as dynamax, which dex.json says it can’t be: add it to data/go/flag-fixes.json
   check: Dynamax Mareanie Max Monday: Mareanie as dynamax, which dex.json says it can’t be: add it to data/go/flag-fixes.json
 2026-12-23 03:19 events: refreshed; nothing new
+2026-12-23 03:19 git: saved changes
+2026-12-23 03:19 github: pushed
+2026-12-23 03:19 parent: record_apps.py failed: recorded, but the push failed: To https://github.com/jemmathornton/jemmas-journals.git ! [rejected] main -> main (non-fast-forward) error: failed to push some refs to 'https://github.com/jemmathornton/jemmas-journals.git' hint: Updates were rejected because the tip of your current branch is behind hint: its remote counterpart. If you want to integrate the remote changes, hint: use 'git pull' before pushing again. hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+2026-12-24 03:49 events: build.py failed: Built site/js/data.js: 1261 entries, 331 costumes, 79 events; 3987 pictures (12 missing: new ones need tools/fetch_sprites.py; the rest have no picture in the game yet); Pokémon HOME: 1298 entries
+  check: Froslass Super Mega Raid Day: Froslass as mega, which dex.json says it can’t be: add it to data/go/flag-fixes.json
+  check: Dynamax Slowpoke Max Monday: Slowpoke as dynamax, which dex.json says it can’t be: add it to data/go/flag-fixes.json
+  check: Dynamax Mareanie Max Monday: Mareanie as dynamax, which dex.json says it can’t be: add it to data/go/flag-fixes.json
+2026-12-24 03:49 events: refreshed; nothing new
